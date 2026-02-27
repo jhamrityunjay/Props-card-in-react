@@ -25,7 +25,7 @@ const Cart = (props) => {
         <p>{props.city} India</p>
       </div>
       <div className='bottom-part-button'>
-         <button>Apply Now</button>
+         <button>Apply Now </button>
       </div>
      </div>
 </div>
